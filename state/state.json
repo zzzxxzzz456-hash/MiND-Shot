@@ -4616,13 +4616,13 @@
   "zscore_revert_btc": {
     "active_trade": {
       "asset": "BTC",
-      "duration_sec": 146384,
+      "duration_sec": 157850,
       "entry": 46955.8,
       "exit_style": "revert",
       "init_sl": 50222.74325609338,
       "last_bar": 1797782400,
-      "live_pnl_leveraged": 3.74,
-      "live_pnl_pct": 0.374,
+      "live_pnl_leveraged": 12.66,
+      "live_pnl_pct": 1.266,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -4664,7 +4664,7 @@
       "side": "short",
       "sl": 50222.74325609338,
       "strategy_id": "zscore_revert_btc",
-      "target": 46206.71999999999,
+      "target": 46185.779999999984,
       "tf": "4h",
       "tp": null
     },
