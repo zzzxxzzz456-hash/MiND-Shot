@@ -3764,13 +3764,13 @@
   "rsi2_bracket_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 24958,
       "entry": 1531.59,
       "exit_style": "bracket",
       "init_sl": 1491.2771344653197,
       "last_bar": 1798574400,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 5.2,
+      "live_pnl_pct": 0.52,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -4059,13 +4059,13 @@
   "stoch_bracket_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 24958,
       "entry": 1531.59,
       "exit_style": "bracket",
       "init_sl": 1477.8395126204264,
       "last_bar": 1798574400,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 5.2,
+      "live_pnl_pct": 0.52,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -4353,7 +4353,7 @@
   },
   "vwap_bracket_eth": {
     "active_trade": null,
-    "last_signal_bar": 1798560000,
+    "last_signal_bar": 1798574400,
     "ml": {
       "cal": {
         "a": 0.995423307343271,
@@ -4591,7 +4591,7 @@
   },
   "vwap_revert_eth": {
     "active_trade": null,
-    "last_signal_bar": 1798560000,
+    "last_signal_bar": 1798574400,
     "ml": {
       "cal": {
         "a": 0.9889452088483218,
@@ -4830,13 +4830,13 @@
   "zscore_revert_btc": {
     "active_trade": {
       "asset": "BTC",
-      "duration_sec": 0,
+      "duration_sec": 24958,
       "entry": 47879.3,
       "exit_style": "revert",
       "init_sl": 45686.085049629255,
       "last_bar": 1798574400,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 5.01,
+      "live_pnl_pct": 0.501,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -4878,7 +4878,7 @@
       "side": "long",
       "sl": 45686.085049629255,
       "strategy_id": "zscore_revert_btc",
-      "target": 48978.39999999999,
+      "target": 48843.84,
       "tf": "4h",
       "tp": null
     },
